@@ -1,0 +1,11 @@
+{
+  "pages": ["pages/library/index", "pages/play/index", "pages/editor/index"],
+  "window": {
+    "navigationBarTitleText": "COURTBOOK 篮球战术",
+    "navigationBarBackgroundColor": "#f6f7f3",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f6f7f3"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

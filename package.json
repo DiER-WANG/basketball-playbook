@@ -1,0 +1,14 @@
+{
+  "name": "courtbook",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "test": "node --test tests/*.test.cjs"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2",
+    "vite": "^6.1.0"
+  }
+}

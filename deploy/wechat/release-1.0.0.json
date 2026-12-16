@@ -1,0 +1,30 @@
+{
+  "appid": "wx2034f2d728a7c302",
+  "app_name": "篮球战术手册",
+  "version": "1.0.0",
+  "upload_status": "uploaded",
+  "experience_status": "selected_verified",
+  "package_bytes": 155427,
+  "features": [
+    "48 套攻防战术（32 进攻 / 16 防守）",
+    "自定义空白战术板",
+    "球员与篮球拖动",
+    "跑位/传球/掩护路线",
+    "最多 12 步动画预览",
+    "本机保存与草稿恢复",
+    "图片导出",
+    "独立防守战术入口",
+    "手工防守轮转动画与对手显隐",
+    "全场控球路径及 NBA 防守三秒提示"
+  ],
+  "verification": [
+    "28 automated tests passed",
+    "Production build passed",
+    "Native WXML/WXSS compilation passed",
+    "WeChat CLI upload succeeded",
+    "WeChat console displayed latest 1.0.0 development version with Experience badge and matching release notes"
+  ],
+  "upload_time_displayed": "2026-12-11 22:42:32",
+  "notes": "Experience/development version updated. No review submission or official release performed.",
+  "latest_change": "新增16套防守战术，合计48套攻防示范；支持防守分区、轮转动画、对手显隐，规范全场控球路径及规则提示"
+}

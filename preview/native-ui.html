@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>COURTBOOK · 微信布局预览</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      :root {
+        --phone-width: min(100vw, 390px);
+        background: #e9eee3;
+      }
+      body {
+        margin: 0 auto;
+        width: min(100%, 390px);
+        min-height: 100vh;
+        box-shadow: 0 0 30px #244f4010;
+      }
+      button {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        padding-left: 14px;
+        padding-right: 14px;
+        overflow: hidden;
+        border: 0;
+        font: inherit;
+        cursor: pointer;
+      }
+      input {
+        border: 0;
+        background: transparent;
+        outline: 0;
+        min-width: 0;
+      }
+      canvas {
+        display: block;
+      }
+      #preview-tools {
+        position: fixed;
+        bottom: 12px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 20;
+        display: flex;
+        gap: 8px;
+        background: #ffffffee;
+        padding: 8px;
+        border: 1px solid #dde5d6;
+        border-radius: 10px;
+        box-shadow: 0 4px 18px #244f4018;
+      }
+      #preview-tools a {
+        font: 11px sans-serif;
+        text-decoration: none;
+        color: #567149;
+        padding: 4px 6px;
+      }
+      #preview-label {
+        font: 10px sans-serif;
+        text-align: center;
+        color: #899681;
+        padding: 10px 8px;
+        background: #f2f5ed;
+      }
+      .categories {
+        overflow-x: auto;
+      }
+      .category-inner {
+        width: max-content;
+      }
+      #native-preview {
+        padding-bottom: 48px;
+      }
+    </style>
+    <style id="native-styles"></style>
+  </head>
+  <body>
+    <div id="preview-label">微信小程序布局预览 · 非微信真机运行</div>
+    <div id="native-preview"></div>
+    <nav id="preview-tools">
+      <a href="?page=library">战术库</a><a href="?page=play">长标题详情</a
+      ><a href="?page=play&saved=1">已收藏状态</a>
+    </nav>
+    <script type="module" src="/preview/native-ui.js"></script>
+  </body>
+</html>

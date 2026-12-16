@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" fill="none">
+<title>COURTBOOK 篮球战术手册</title>
+<g transform="translate(0 -14) scale(.9)">  <g stroke="#214F40" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M184 84 A72 72 0 1 0 184 172" stroke-width="12"/>
+    <path d="M111 58 C85 88 85 168 111 198" stroke-width="8"/>
+    <path d="M56 128 H142" stroke-width="8"/>
+  </g>
+  <path d="M126 162 C150 155 168 126 190 92" stroke="#D99A53" stroke-width="12" stroke-linecap="round"/>
+  <path d="M178 86 L197 83 L194 103" stroke="#D99A53" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="126" cy="162" r="10" fill="#D99A53"/>
+</g>
+<text x="236" y="104" fill="#214F40" font-family="Arial,Helvetica,sans-serif" font-size="68" font-weight="700" letter-spacing="1">COURTBOOK</text>
+<text x="240" y="146" fill="#7B8C6F" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="5">BASKETBALL PLAYBOOK</text>
+</svg>

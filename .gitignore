@@ -1,0 +1,6 @@
+node_modules/
+dist/
+project.private.config.json
+.DS_Store
+courtbook-online/
+public-site/

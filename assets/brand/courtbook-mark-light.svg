@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <title>COURTBOOK 篮球战术手册</title>
+  <desc>篮球轮廓形成字母 C，橙色球与跑位箭头指向右上方。</desc>
+  <g stroke="#EEF4DF" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M184 84 A72 72 0 1 0 184 172" stroke-width="12"/>
+    <path d="M111 58 C85 88 85 168 111 198" stroke-width="8"/>
+    <path d="M56 128 H142" stroke-width="8"/>
+  </g>
+  <path d="M126 162 C150 155 168 126 190 92" stroke="#D99A53" stroke-width="12" stroke-linecap="round"/>
+  <path d="M178 86 L197 83 L194 103" stroke="#D99A53" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="126" cy="162" r="10" fill="#D99A53"/>
+</svg>

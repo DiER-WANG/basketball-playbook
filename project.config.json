@@ -1,0 +1,14 @@
+{
+  "description": "COURTBOOK 篮球战术手册",
+  "miniprogramRoot": "miniprogram/",
+  "compileType": "miniprogram",
+  "appid": "wx2034f2d728a7c302",
+  "projectname": "courtbook",
+  "setting": {
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true
+  },
+  "libVersion": "3.7.1"
+}

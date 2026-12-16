@@ -1,0 +1,322 @@
+/* Fixed-width actions prevent native button defaults from squeezing the title. */
+.editor-heading {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin-bottom: 20rpx;
+}
+.editor-title {
+  font-size: 38rpx;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #254a39;
+  white-space: nowrap;
+}
+.editor-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+  min-height: 44px;
+  margin-top: 12rpx;
+}
+.editor-summary {
+  flex: 1;
+  min-width: 0;
+  font-size: 21rpx;
+  line-height: 1.5;
+  color: #8b9b7c;
+  white-space: nowrap;
+}
+.editor-heading .heading-actions {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  width: 260rpx;
+  gap: 12rpx;
+}
+.editor-heading .heading-actions button.editor-action {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 144rpx;
+  min-width: 44px;
+  max-width: 144rpx;
+  height: 72rpx;
+  min-height: 44px;
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #708263;
+  border: 1rpx solid #dfe7d5;
+  border-radius: 12rpx;
+  font-size: 22rpx;
+  line-height: 1;
+  white-space: nowrap;
+}
+.editor-heading .heading-actions button.save-action {
+  width: 104rpx;
+  max-width: 104rpx;
+  background: #28563f;
+  color: #ffffff;
+  border-color: #28563f;
+}
+.editor-page {
+  padding: 28rpx 30rpx 64rpx;
+}
+.editor-name {
+  margin-bottom: 24rpx;
+}
+.editor-name > text {
+  display: block;
+  font-size: 22rpx;
+  color: #8b997e;
+  margin-bottom: 12rpx;
+}
+.editor-name input,
+.step-edit input {
+  background: white;
+  border: 1rpx solid #dfe7d5;
+  border-radius: 12rpx;
+  padding: 20rpx 22rpx;
+  font-size: 26rpx;
+  color: #547247;
+}
+.settings {
+  background: white;
+  border: 1rpx solid #e1e7da;
+  border-radius: 18rpx;
+  padding: 20rpx 24rpx;
+  margin-bottom: 24rpx;
+}
+.setting-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16rpx;
+  font-size: 24rpx;
+  margin: 12rpx 0;
+}
+.segmented {
+  display: flex;
+  background: #eef2e8;
+  padding: 5rpx;
+  border-radius: 10rpx;
+}
+.segmented > view {
+  padding: 12rpx 24rpx;
+  font-size: 22rpx;
+  color: #8a997d;
+}
+.segmented .selected {
+  background: #28563f;
+  color: white;
+  border-radius: 7rpx;
+}
+.board {
+  background: white;
+  border: 1rpx solid #dfe7d5;
+  border-radius: 20rpx;
+  padding: 20rpx;
+  overflow: hidden;
+}
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10rpx;
+  margin-bottom: 18rpx;
+}
+.toolbar > view {
+  background: #f0f4e9;
+  padding: 16rpx 19rpx;
+  font-size: 22rpx;
+  color: #879b75;
+  border-radius: 10rpx;
+}
+.toolbar .selected {
+  background: #28563f;
+  color: white;
+}
+.toolbar .disabled {
+  opacity: 0.4;
+}
+.court-wrap {
+  width: 100%;
+  border-radius: 12rpx;
+  overflow: hidden;
+}
+.court-wrap.half {
+  height: 560rpx;
+}
+.court-wrap.full {
+  height: 840rpx;
+}
+.court {
+  width: 100%;
+  height: 100%;
+}
+.entity-tray {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12rpx;
+  margin-top: 22rpx;
+}
+.entity-tray > text {
+  font-size: 20rpx;
+  color: #93a382;
+  margin-right: 4rpx;
+}
+.entity-tray > view {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58rpx;
+  height: 58rpx;
+  border-radius: 50%;
+  background: #ecf3e2;
+  border: 1rpx solid #dbe6ce;
+  font-size: 23rpx;
+  color: #527346;
+}
+.entity-tray .ball-entity {
+  width: auto;
+  padding: 0 18rpx;
+  color: #bd8643;
+  background: #fbf1e2;
+  border-color: #eedfc6;
+  border-radius: 10rpx;
+}
+.entity-tray .defense-toggle {
+  width: auto;
+  padding: 0 12rpx;
+  background: transparent;
+  border: 0;
+  color: #b7806c;
+  font-size: 22rpx;
+}
+.defenders > view {
+  color: #ad725e;
+  background: #f9ece5;
+  border-color: #ebd8cd;
+  font-size: 20rpx;
+}
+.instruction {
+  background: #f2f6eb;
+  border-radius: 12rpx;
+  padding: 20rpx;
+  margin-top: 20rpx;
+}
+.instruction > view {
+  font-size: 23rpx;
+  color: #71895e;
+  margin-bottom: 8rpx;
+}
+.instruction > text {
+  font-size: 22rpx;
+  color: #93a082;
+  line-height: 1.8;
+}
+.preview-controls {
+  display: flex;
+  gap: 16rpx;
+  align-items: center;
+  margin-top: 24rpx;
+}
+.preview-controls button {
+  margin: 0;
+  font-size: 23rpx;
+  padding: 20rpx 25rpx;
+}
+.preview-controls > text {
+  font-size: 22rpx;
+  color: #8d9d7b;
+}
+.preview-controls > button:last-child {
+  margin-left: auto;
+  background: none;
+  color: #93a17f;
+  font-size: 20rpx;
+  padding: 12rpx;
+}
+.steps-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 30rpx 0 20rpx;
+  font-size: 29rpx;
+  font-weight: 600;
+}
+.steps-heading button {
+  margin: 0;
+  background: #eaf2de;
+  color: #769561;
+  font-size: 22rpx;
+  padding: 14rpx 20rpx;
+}
+.steps-scroll {
+  white-space: nowrap;
+}
+.steps-row {
+  display: flex;
+  gap: 14rpx;
+}
+.steps-row > view {
+  flex-shrink: 0;
+  padding: 18rpx 26rpx;
+  background: white;
+  border: 1rpx solid #dfe7d4;
+  border-radius: 12rpx;
+  font-size: 23rpx;
+  color: #8ea27b;
+}
+.steps-row .selected {
+  background: #28563f;
+  border-color: #28563f;
+  color: white;
+}
+.step-edit {
+  display: flex;
+  gap: 16rpx;
+  align-items: center;
+  margin-top: 22rpx;
+}
+.step-edit input {
+  flex: 1;
+  min-width: 0;
+}
+.step-edit button {
+  margin: 0;
+  flex-shrink: 0;
+  background: none;
+  color: #b29078;
+  font-size: 22rpx;
+  padding: 18rpx;
+}
+.help {
+  padding: 26rpx;
+  background: #eaf1e0;
+  border-radius: 16rpx;
+  margin-top: 28rpx;
+}
+.help > view:first-child {
+  font-size: 26rpx;
+  color: #6c8557;
+  font-weight: 600;
+  margin-bottom: 16rpx;
+}
+.help > text {
+  display: block;
+  font-size: 23rpx;
+  line-height: 1.9;
+  color: #82966b;
+  margin: 8rpx 0;
+}
+.help-note {
+  font-size: 21rpx;
+  line-height: 1.9;
+  color: #9baa89;
+  margin-top: 16rpx;
+}

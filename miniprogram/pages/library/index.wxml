@@ -1,0 +1,23 @@
+<view class="page">
+ <view class="brand"><image class="brand-icon" src="/assets/courtbook-icon.png" mode="aspectFit" aria-label="COURTBOOK Logo"/><view class="brand-copy">COURTBOOK<view class="brand-sub">篮球战术手册</view></view><button class="icon-button library-share" open-type="share" aria-label="分享战术库给微信好友或群" hover-class="action-hover"><view class="action-face"><view class="share-icon" aria-hidden="true"><view class="share-line share-line-top"></view><view class="share-line share-line-bottom"></view><view class="share-dot share-dot-left"></view><view class="share-dot share-dot-top"></view><view class="share-dot share-dot-bottom"></view></view></view></button></view>
+ <view class="hero"><view class="hero-title">把战术看懂，<text class="green">把配合打出来。</text></view><view class="hero-bottom"><text>{{offenseCount}} 进攻 / {{defenseCount}} 防守</text><text>2–5 人配合</text><text>全场 / 半场</text></view></view>
+ <button class="blank-entry" bindtap="createEditor"><view><view>＋ 空白战术板</view><text>自主布置配合</text></view><text>↗</text></button>
+ <view class="draft-entry" wx:if="{{hasDraft}}" bindtap="resumeEditor">继续上次编辑的草稿 →</view>
+ <view class="custom-heading" wx:if="{{customTactics.length}}"><text>我的战术</text><text>{{customTactics.length}} 套</text></view>
+ <scroll-view scroll-x class="custom-scroll" wx:if="{{customTactics.length}}"><view class="custom-row"><view wx:for="{{customTactics}}" wx:key="id" data-id="{{item.id}}" bindtap="editCustom"><view>{{item.name}}</view><text>{{item.players}} 人 · {{item.mode==='full'?'全场':'半场'}} · {{item.steps.length}} 步</text><text class="custom-open">打开并编辑 ↗</text></view></view></scroll-view>
+ <view class="tabs"><view class="{{side==='offense'&&!favoritesOnly?'active':''}}" data-value="offense" bindtap="tab">进攻战术</view><view class="{{side==='defense'&&!favoritesOnly?'active':''}}" data-value="defense" bindtap="tab">防守战术</view><view class="{{favoritesOnly?'active':''}}" data-value="favorites" bindtap="tab">我的收藏 <text>{{favorites.length}}</text></view></view>
+ <view class="search"><text>⌕</text><input placeholder="搜索战术、跑位或配合" value="{{query}}" bindinput="search"/></view>
+ <view class="section-row"><text>{{side==='defense'?'防守人数':side==='all'?'演示人数':'进攻人数'}}</text><view class="number-options"><view wx:for="{{numbers}}" wx:key="*this" class="{{players===item?'selected':''}}" data-value="{{item}}" bindtap="players">{{item===0?'全部':item+'人'}}</view></view></view>
+ <scroll-view class="categories" scroll-x><view class="category-inner"><view wx:for="{{categories}}" wx:key="*this" class="category {{category===item?'selected':''}}" data-value="{{item}}" bindtap="category">{{item}}</view></view></scroll-view>
+ <view class="list-heading"><text>{{favoritesOnly?'我的战术收藏':side==='defense'?'防守战术':'进攻战术'}}</text><text class="muted">{{visible.length}} 套战术</text></view>
+ <view wx:if="{{!visible.length}}" class="empty">暂无匹配战术<view>试试其他人数或分类</view></view>
+ <view class="play-card" wx:for="{{visible}}" wx:key="id" data-id="{{item.id}}" bindtap="open">
+  <view class="card-top"><view class="card-symbol">{{item.numberText}}<text>PLAYERS</text></view><view class="card-title"><view>{{item.name}}</view><text>{{item.en}}</text></view><view class="card-actions">
+   <button class="icon-button save {{item.saved?'saved':''}}" data-id="{{item.id}}" catchtap="favorite" aria-label="{{item.saved?'取消收藏':'收藏'}}{{item.name}}" hover-class="action-hover"><view class="action-face"><text class="action-star">{{item.saved?'★':'☆'}}</text></view></button>
+   <button class="icon-button card-share" open-type="share" data-id="{{item.id}}" catchtap="shareTap" aria-label="分享{{item.name}}给微信好友或群" hover-class="action-hover"><view class="action-face"><view class="share-icon" aria-hidden="true"><view class="share-line share-line-top"></view><view class="share-line share-line-bottom"></view><view class="share-dot share-dot-left"></view><view class="share-dot share-dot-top"></view><view class="share-dot share-dot-bottom"></view></view></view></button>
+  </view></view>
+  <view class="card-desc">{{item.description}}</view>
+  <view class="card-bottom"><view><text class="tag">{{item.category}}</text><text class="difficulty">{{item.difficulty}}</text></view><text class="card-action">查看战术 ↗</text></view>
+ </view>
+ <view class="footer">LESS GUESSWORK. MORE TEAMWORK.<view>为每一个热爱篮球的人而做。</view></view>
+</view>
